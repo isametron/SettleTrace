@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "run_id": "e09cc2efd4df",
-  "run_started_at": "2026-09-01T15:18:01+00:00",
-  "run_completed_at": "2026-09-01T15:20:38+00:00",
-  "duration_seconds": 156.6,
+  "run_id": "fa7aeaccaed6",
+  "run_started_at": "2026-09-04T14:04:54+00:00",
+  "run_completed_at": "2026-09-04T14:06:22+00:00",
+  "duration_seconds": 87.5,
   "data_source": "data/demo_batch (frozen, num_orders=150 seed=42)",
   "total_orders": 150,
   "tier_counts": {
@@ -26,15 +26,15 @@
   "agent_invoked_count": 19,
   "agent_failed_count": 0,
   "control_sample_count": 5,
-  "agent_model": "qwen2.5-7b-instruct",
-  "agent_prompt_version": "e07e929411a5",
+  "agent_model": "databricks-meta-llama-3-3-70b-instruct",
+  "agent_prompt_version": "39b2e0228d39",
   "agent_temperature": 0.0,
-  "agent_total_latency_ms": 134820,
+  "agent_total_latency_ms": 67705,
   "agreement_on_flagged": {
-    "agree": 12,
-    "disagree": 2
+    "agree": 14
   },
-  "mean_agent_confidence": 0.961,
+  "mean_agent_confidence": 0.926,
+  "explanations_citing_figures": 19,
   "orders_needing_human_review": 14,
   "orders_auto_cleared": 136,
   "autonomous_actions_taken": 0,
