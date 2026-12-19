@@ -88,9 +88,10 @@ That split is not caution for its own sake. It is a measured decision: a 7B
 model scored 17/19 against the same answer key the engine gets 150/150 on, so
 letting the model overrule the engine would *lower* accuracy.
 
-## How this maps to "the bar"
+## Explainable, bounded, gated
 
-> "Every money action explainable, bounded and gated."
+The design target: every decision that could move money must be explainable,
+bounded and gated, and nothing acts on its own.
 
 | Requirement | How it is enforced | Where to verify it |
 |---|---|---|
@@ -104,9 +105,6 @@ signal**: on the 7B run, mean agent confidence was 0.961 and the two wrong
 answers came in at 0.95 and 1.00, at or above average. An auto-clear threshold
 at 0.95 would have passed both misses through. That is why nothing auto-clears
 on agent confidence, on any model.
-
-Note on provenance: the wording above is quoted from the brief. It is not
-otherwise reproduced in this repository.
 
 ## Quickstart
 
@@ -254,7 +252,7 @@ SHA-256 digest asserted at generation time. Both exist because the frozen batch
 was once *not* reproducible across environments: the module-level `random`
 functions share one Mersenne Twister with every library in the interpreter, so
 anything drawing from it before generation silently shifted the output for a
-fixed seed. See the Day 6 entry in `docs/day-log.md`.
+fixed seed.
 
 `ground_truth` is the answer key: one row per order with the true label and a
 short explanation. A real engine would have to reconstruct it; it exists here
@@ -394,3 +392,9 @@ is actually run.
   stages 1, 2 and 4. Stage 3 cost is set by the serving endpoint.
 - **The synthetic data is synthetic.** Real settlement files carry FX, chargebacks,
   partial captures and processor-specific fee schedules that this does not model.
+
+## Author
+
+Built by Siddhant (BMS College of Engineering, Bengaluru). AI coding tools were used for minor help.
+
+Released under the [MIT License](LICENSE).

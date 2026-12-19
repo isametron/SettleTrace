@@ -11,3 +11,10 @@ __pycache__/
 # OS / editor
 .DS_Store
 .vscode/
+
+# Local assistant config — never goes to GitHub
+CLAUDE.md
+.claude/
+
+# Working notes — kept locally, not published
+docs/day-log.md
